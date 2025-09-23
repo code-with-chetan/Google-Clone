@@ -3,7 +3,7 @@ A simple **Google Search UI Clone** built with **HTML** and **Tailwind CSS v4**.
 
 
 ## 🌐 Live Demo
-["my-google-ui-clone.netlify.app"]
+my-google-ui-clone.netlify.app
 
 
 ## ✨ Features
