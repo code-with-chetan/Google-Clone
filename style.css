@@ -1,2 +1,25 @@
 @import "tailwindcss";
 
+@layer components{
+    .google-heading{
+        @apply hidden sm:block hover:underline;
+    }
+
+    .google-bodyBtn{
+        @apply px-4 py-[7px] bg-gray-100 text-gray-800 text-sm hover:border-[1px] rounded
+         border-gray-300 cursor-pointer;
+    }
+
+    .google-footerFirstDiv{
+        @apply flex flex-wrap justify-center sm:justify-start space-x-4;
+    }
+
+    .google-footerSecondDiv{
+        @apply sm:justify-end;
+    }
+
+    .footer-text{
+        @apply hover:underline;
+    }
+}
+
