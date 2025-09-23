@@ -38,7 +38,9 @@
     font-feature-settings: var(--default-font-feature-settings, normal);
     font-variation-settings: var(--default-font-variation-settings, normal);
     -webkit-tap-highlight-color: transparent;
-  }
+    -webkit-font-feature-settings: var(--default-font-feature-settings, normal);
+    -moz-font-feature-settings: var(--default-font-feature-settings, normal);
+}
   hr {
     height: 0;
     color: inherit;
@@ -65,7 +67,9 @@
     font-feature-settings: var(--default-mono-font-feature-settings, normal);
     font-variation-settings: var(--default-mono-font-variation-settings, normal);
     font-size: 1em;
-  }
+    -webkit-font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    -moz-font-feature-settings: var(--default-mono-font-feature-settings, normal);
+}
   small {
     font-size: 80%;
   }

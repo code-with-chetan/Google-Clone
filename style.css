@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+
 @layer components{
     .google-heading{
         @apply hidden sm:block hover:underline;
